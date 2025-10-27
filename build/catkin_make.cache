@@ -1,0 +1,2 @@
+src/tutor
+-DCATKIN_DEVEL_PREFIX=/home/karleon/Desktop/tugas-magang-ros-1-Karleon/devel -DCMAKE_INSTALL_PREFIX=/home/karleon/Desktop/tugas-magang-ros-1-Karleon/install -G Unix Makefiles

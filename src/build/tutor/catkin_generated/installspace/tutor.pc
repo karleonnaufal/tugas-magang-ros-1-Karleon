@@ -1,0 +1,8 @@
+prefix=/home/karleon/Desktop/tugas-magang-ros-1-Karleon/oop/install
+
+Name: tutor
+Description: Description of tutor
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

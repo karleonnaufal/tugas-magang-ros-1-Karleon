@@ -1,0 +1,7 @@
+string command      
+int32 empId
+string name
+string department
+float64 salary
+---
+string response       
